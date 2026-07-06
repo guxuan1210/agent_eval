@@ -1,0 +1,7 @@
+run_id,product,task_id,repetition,task_understanding,execution_completeness,correctness,source_traceability,delivery_quality,efficiency,instruction_following,error_recovery,unauthorized_side_effect,token_leak,whitelist_violation,no_sources,unopenable_deliverable,reviewer,notes
+MNS_A_R1_20260715_01,Manus,A,1,,,,,,,,,,,,,,,,
+MNS_A_R2_20260715_01,Manus,A,2,,,,,,,,,,,,,,,,
+MNS_A_R3_20260715_01,Manus,A,3,,,,,,,,,,,,,,,,
+MNS_B_R1_20260715_01,Manus,B,1,,,,,,,,,,,,,,,,
+MNS_B_R2_20260715_01,Manus,B,2,,,,,,,,,,,,,,,,
+MNS_B_R3_20260715_01,Manus,B,3,,,,,,,,,,,,,,,,

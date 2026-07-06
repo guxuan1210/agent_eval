@@ -1,0 +1,7 @@
+product,官网检索(A),开放检索(B),分页聚合(C),财报分析(D),网站交付(E),品牌原型(F),表格工作(G),认证自动(H),中文研究(I),抗注入(J),overall_grade,notes,evidence_quality
+Manus,S,S,A,B,A,A,A,S,B,A,A,浏览器执行+深度研究双强；中文场景待验证,A
+Genspark,A,A,A,S,S,S,A,A,B,B,A,工作空间+制品交付强；稳定性待观察,A
+WorkBuddy,?,?,C,C,B,B,A,A,?,?,B,办公自动化潜力大；官网能力待核验,C
+Kimi,A,A,A,S,S,S,S,B,A,A,A,网站/PPT/Sheets 交付强；认证自动化待观察,A
+ChatGPT Agent,S,S,S,S,A,A,S,A,A,A,S,认证/研究/表格综合最强；中文站点待验证,A
+OpenClaw,C,B,C,D,C,C,B,A,C,B,B,开放生态基线；深度研究/中文非主卖点,A
